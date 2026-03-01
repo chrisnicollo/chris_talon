@@ -10,9 +10,9 @@ tag(): user.file_manager
 tag(): user.anaconda
 tag(): user.git
 
-module load [<user.text>]: 
+module load [<user.text>]:
     insert("module load ")
     insert(user.text or "")
-module spyder [<user.text>]: 
+module spyder [<user.text>]:
     insert("module spyder ")
     insert(user.text or "")

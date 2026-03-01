@@ -15,7 +15,6 @@ class Language:
 # here which have a supported language mode; that's why there are so many
 # commented out entries.
 code_languages = [
-    Language("armv8", ["arm", "arm vee", "arm vee eight"], ["s"]), # chrisnicollo EDIT
     # Language("assembly", "assembly", ["asm", "s"]),
     # Language("bash", "bash", ["sh", "bashbook"]),
     Language("batch", "batch", ["bat"]),
@@ -36,7 +35,6 @@ code_languages = [
     Language("kotlin", "kotlin", ["kt"]),
     Language("lua", "lua", ["lua"]),
     Language("markdown", "mark down", ["md"]),
-    Language("matlab", "mat lab", ["m"]), # chrisnicollo EDIT
     # Language("perl", "perl", ["pl"]),
     Language("php", "p h p", ["php"]),
     # Language("powershell", "power shell", ["ps1"]),

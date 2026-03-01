@@ -70,6 +70,9 @@ push braces:
     insert("{c_variable} ")
     insert(user.formatted_text(phrase, "PRIVATE_CAMEL_CASE,NO_SPACES"))
 
+# chrisnicollo EDIT: Comment out command for single-letter C variable
+# <user.c_variable> <user.letter>: insert("{c_variable} {letter} ")
+
 # Ex. (int *)
 cast to <user.c_cast>: "{c_cast}"
 standard cast to <user.stdint_cast>: "{stdint_cast}"

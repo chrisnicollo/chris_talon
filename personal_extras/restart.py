@@ -11,7 +11,7 @@ class Actions:
         print("Restarting:", talon_app)
         os.startfile(talon_app.exe)
         talon_app.quit()
-        
+
     def talon_quit():
         """quit talon"""
         talon_app = ui.apps(pid=os.getpid())[0]
