@@ -1,5 +1,6 @@
 tag: user.file_manager
 -
+
 tag(): user.address
 tag(): user.navigation
 
@@ -8,7 +9,7 @@ manager show: user.file_manager_toggle_pickers()
 manager close: user.file_manager_hide_pickers()
 manager refresh: user.file_manager_update_lists()
 # chrisnicollo EDIT START: Remove unused folder open parent command
-# (go parent | daddy): user.file_manager_open_parent()
+# go parent | daddy: user.file_manager_open_parent()
 go parent: user.file_manager_open_parent()
 # chrisnicollo EDIT END
 ^follow {user.file_manager_directories}$:

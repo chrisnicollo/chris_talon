@@ -7,7 +7,6 @@ app: windows_power_shell
 app: windows_terminal
 and win.title: /PowerShell/
 """
-ctx.tags = ["user.file_manager"] # chrisnicollo EDIT: Activate file manager commands within PowerShell
 
 directories_to_remap = {}
 directories_to_exclude = {}
@@ -34,12 +33,6 @@ class UserActions:
         )
         actions.key("enter")
 
-    def file_manager_open_parent():
-        actions.insert("cd ..")
-        actions.key("enter")
-        if settings.get("user.powershell_always_refresh_title"):
-            actions.user.file_manager_refresh_title()
-
     def file_manager_current_path():
         path = ui.active_window().title
         path = path.replace("Administrator:  ", "").replace("Windows PowerShell: ", "")
@@ -58,30 +51,6 @@ class UserActions:
         if settings.get("user.powershell_always_refresh_title"):
             actions.user.file_manager_refresh_title()
 
-    def file_manager_select_directory(path: str):
-        """selects the directory"""
-        actions.insert(f'"{path}"')
-
-    def file_manager_new_folder(name: str):
-        """Creates a new folder in a gui filemanager or inserts the command to do so for terminals"""
-        actions.insert(f'mkdir "{name}"')
-
-    def file_manager_open_file(path: str):
-        """opens the file"""
-        actions.insert(f'./"{path}"')
-        actions.key("enter")
-
-    def file_manager_select_file(path: str):
-        """selects the file"""
-        actions.insert(path)
-
     def file_manager_open_volume(volume: str):
         """file_manager_open_volume"""
         actions.user.file_manager_open_directory(volume)
-
-    # chrisnicollo EDIT START
-    def terminal_print_working_directory():
-        """Shows working directory"""
-        actions.insert("pwd")
-        actions.key("enter")
-    # chrisnicollo EDIT END

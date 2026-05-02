@@ -53,6 +53,9 @@ class Actions:
         actions.insert("y")
         actions.key("enter")
 
+    def terminal_escape_string(string: str) -> str:
+        return string.replace(" ", "` ")
+    
     # chrisnicollo EDIT START
     def terminal_print_working_directory():
         """Shows working directory"""
