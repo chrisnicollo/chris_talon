@@ -2,27 +2,41 @@ list: user.code_common_function
 code.language: python
 -
 
+all
+any
+boolean: "bool"
+dick: "dict"
 enumerate
+float
+input
 integer: "int"
+is instance: "isinstance"
 length: "len"
 list
-print
-range
-set
-split
-string: "str"
-update
-# chrisnicollo EDIT START: Add more common functions
-absolute: "abs"
-deck: "deque"
-dict
-filter
-float
 map
 max
 min
+next
+open
+print
+range
+reversed
+round
+set
+sorted
+string: "str"
+zip
+
+# chrisnicollo EDIT START: Add more common functions
+absolute: "abs"
+deck: "deque"
+filter
 ord
-sum
-tuple
-type
 # chrisnicollo EDIT END
+
+# Talon Python functions
+cron after: cron.after
+cron cancel: cron.cancel
+cron interval: cron.interval
+F S watch: fs.watch
+settings get: "settings.get"
