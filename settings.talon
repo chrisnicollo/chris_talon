@@ -62,6 +62,12 @@ settings():
     # Set the amount to scroll left/right
     user.mouse_wheel_horizontal_amount = 40
 
+    # Set the duration to hold mouse clicks in milliseconds. 0 means no hold.
+    # In some full-screen applications, particularly games, mouse clicks may not
+    # be recognized unless held for a short duration.  If this occurs, try
+    # starting with a setting of 16.
+    user.mouse_click_hold = 0
+
     # If `true`, start mouse grid numbering on the bottom left (vs. top left)
     user.grids_put_one_bottom_left = true
 
@@ -102,7 +108,7 @@ settings():
     # -width windows are resized to stay full-height/width.
     # user.window_snap_screen = "size aware"
 
-    # Mode enabled on Talon launch (command by default; dictation or sleep are other options)
+    # Mode enabled on Talon launch (command by default; dictation, mixed or sleep are other options)
     # chrisnicollo EDIT: was originally commented out
     user.initial_mode = "sleep"
 
